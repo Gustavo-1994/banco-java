@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Retiro</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Retiro de dinero</h1>
+
+<form action="/web/procesarRetiro" method="post">
+
+    <input type="hidden" name="documento" th:value="${documento}">
+
+    <label>Monto a retirar:</label>
+    <input type="number" name="monto" required>
+
+    <br><br>
+
+    <button type="submit">Retirar</button>
+
+</form>
+
+<br>
+
+<a th:href="@{/web/login(documento=${documento})}">Volver</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Historial de transacciones</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+<div class="container">
+<h1>Historial de transacciones</h1>
+
+<table border="1">
+
+    <tr>
+        <th>Tipo</th>
+        <th>Monto</th>
+        <th>Fecha</th>
+        <th>Cliente origen</th>
+        <th>Cliente destino</th>
+    </tr>
+
+    <tr th:each="t : ${transacciones}">
+        <td th:text="${t.tipo}"></td>
+        <td th:text="${t.monto}"></td>
+        <td th:text="${t.fecha}"></td>
+        <td th:text="${t.clienteOrigenId}"></td>
+        <td th:text="${t.clienteDestinoId}"></td>
+    </tr>
+
+</table>
+
+<br>
+
+<a href="/web/menu">Volver al menú</a>
+</div>
+</body>
+</html>

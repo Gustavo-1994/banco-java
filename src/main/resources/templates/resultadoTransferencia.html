@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado transferencia</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Resultado de la transferencia</h1>
+
+<p><strong>Mensaje:</strong> <span th:text="${resultadoTransferencia.mensaje}"></span></p>
+
+<p th:if="${resultadoTransferencia.saldoOrigen != null}">
+    Saldo origen: <span th:text="${resultadoTransferencia.saldoOrigen}"></span>
+</p>
+
+<p th:if="${resultadoTransferencia.saldoDestino != null}">
+    Saldo destino: <span th:text="${resultadoTransferencia.saldoDestino}"></span>
+</p>
+
+<br>
+
+<a href="/">Volver al inicio</a>
+</div>
+</body>
+</html>

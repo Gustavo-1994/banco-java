@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Cajero</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Menú del Cajero</h1>
+
+<p><strong>Cliente:</strong> <span th:text="${cliente.nombre}"></span></p>
+<p><strong>Documento:</strong> <span th:text="${cliente.documento}"></span></p>
+<p><strong>Saldo:</strong> <span th:text="${cliente.saldo}"></span></p>
+
+<br>
+
+<a href="/web/retiro">Ir a Retiro</a>
+<br><br>
+
+<a href="/web/transferencia">Ir a Transferencia</a>
+<br><br>
+
+<a href="/web/transacciones">Ver transacciones</a>
+<br><br>
+
+<a href="/logout">Cerrar sesión</a>
+</div>
+</body>
+</html>
